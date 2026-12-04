@@ -3,181 +3,181 @@
     {
       "start": 2000,
       "label": "2000 → current",
-      "games": 67524,
+      "games": 67678,
       "backtest": null
     },
     {
       "start": 2001,
       "label": "2001 → current",
-      "games": 65234,
+      "games": 65388,
       "backtest": null
     },
     {
       "start": 2002,
       "label": "2002 → current",
-      "games": 62944,
+      "games": 63098,
       "backtest": null
     },
     {
       "start": 2003,
       "label": "2003 → current",
-      "games": 60580,
+      "games": 60734,
       "backtest": null
     },
     {
       "start": 2004,
       "label": "2004 → current",
-      "games": 58216,
+      "games": 58370,
       "backtest": null
     },
     {
       "start": 2005,
       "label": "2005 → current",
-      "games": 55778,
+      "games": 55932,
       "backtest": null
     },
     {
       "start": 2006,
       "label": "2006 → current",
-      "games": 53340,
+      "games": 53494,
       "backtest": null
     },
     {
       "start": 2007,
       "label": "2007 → current",
-      "games": 50968,
+      "games": 51122,
       "backtest": null
     },
     {
       "start": 2008,
       "label": "2008 → current",
-      "games": 48596,
+      "games": 48750,
       "backtest": null
     },
     {
       "start": 2009,
       "label": "2009 → current",
-      "games": 46224,
+      "games": 46378,
       "backtest": null
     },
     {
       "start": 2010,
       "label": "2010 → current",
-      "games": 43852,
+      "games": 44006,
       "backtest": null
     },
     {
       "start": 2011,
       "label": "2011 → current",
-      "games": 41480,
+      "games": 41634,
       "backtest": null
     },
     {
       "start": 2012,
       "label": "2012 → current",
-      "games": 39108,
+      "games": 39262,
       "backtest": null
     },
     {
       "start": 2013,
       "label": "2013 → current",
-      "games": 36402,
+      "games": 36556,
       "backtest": null
     },
     {
       "start": 2014,
       "label": "2014 → current",
-      "games": 33696,
+      "games": 33850,
       "backtest": null
     },
     {
       "start": 2015,
       "label": "2015 → current",
-      "games": 30924,
+      "games": 31078,
       "backtest": null
     },
     {
       "start": 2016,
       "label": "2016 → current",
-      "games": 28152,
+      "games": 28306,
       "backtest": null
     },
     {
       "start": 2017,
       "label": "2017 → current",
-      "games": 25380,
+      "games": 25534,
       "backtest": null
     },
     {
       "start": 2018,
       "label": "2018 → current",
-      "games": 22608,
+      "games": 22762,
       "backtest": null
     },
     {
       "start": 2019,
       "label": "2019 → current",
-      "games": 19836,
+      "games": 19990,
       "backtest": null
     },
     {
       "start": 2020,
       "label": "2020 → current",
-      "games": 17298,
+      "games": 17452,
       "backtest": null
     },
     {
       "start": 2021,
       "label": "2021 → current",
-      "games": 14518,
+      "games": 14672,
       "backtest": null
     },
     {
       "start": 2022,
       "label": "2022 → current",
-      "games": 11738,
+      "games": 11892,
       "backtest": null
     },
     {
       "start": 2023,
       "label": "2023 → current",
-      "games": 8958,
+      "games": 9112,
       "backtest": null
     },
     {
       "start": 2024,
       "label": "2024 → current",
-      "games": 6254,
+      "games": 6408,
       "backtest": {
-        "games": 850,
-        "modelBrier": 0.5892,
-        "modelLogLoss": 0.9899,
-        "marketBrier": 0.5779,
-        "marketLogLoss": 0.9725
+        "games": 1004,
+        "modelBrier": 0.5932,
+        "modelLogLoss": 0.9954,
+        "marketBrier": 0.5819,
+        "marketLogLoss": 0.9784
       }
     },
     {
       "start": 2025,
       "label": "2025 → current",
-      "games": 3550,
+      "games": 3704,
       "backtest": {
-        "games": 850,
-        "modelBrier": 0.5926,
-        "modelLogLoss": 0.9947,
-        "marketBrier": 0.5779,
-        "marketLogLoss": 0.9725
+        "games": 1004,
+        "modelBrier": 0.5971,
+        "modelLogLoss": 1.0007,
+        "marketBrier": 0.5819,
+        "marketLogLoss": 0.9784
       }
     },
     {
       "start": 2026,
       "label": "Current season only",
-      "games": 850,
+      "games": 1004,
       "backtest": {
-        "games": 850,
-        "modelBrier": 0.622,
-        "modelLogLoss": 1.0358,
-        "marketBrier": 0.5779,
-        "marketLogLoss": 0.9725
+        "games": 1004,
+        "modelBrier": 0.6174,
+        "modelLogLoss": 1.0293,
+        "marketBrier": 0.5819,
+        "marketLogLoss": 0.9784
       }
     }
   ],
@@ -185,244 +185,244 @@
     {
       "start": 1999,
       "label": "1999 → current",
-      "games": 7118,
+      "games": 7147,
       "backtest": null,
-      "miaHome": 0.5982,
-      "margin": 3.3055
+      "miaHome": 0.5963,
+      "margin": 3.2358
     },
     {
       "start": 2000,
       "label": "2000 → current",
-      "games": 6870,
+      "games": 6899,
       "backtest": null,
-      "miaHome": 0.5991,
-      "margin": 3.3352
+      "miaHome": 0.5971,
+      "margin": 3.2629
     },
     {
       "start": 2001,
       "label": "2001 → current",
-      "games": 6622,
+      "games": 6651,
       "backtest": null,
-      "miaHome": 0.593,
-      "margin": 3.1251
+      "miaHome": 0.5909,
+      "margin": 3.0509
     },
     {
       "start": 2002,
       "label": "2002 → current",
-      "games": 6374,
+      "games": 6403,
       "backtest": null,
-      "miaHome": 0.5793,
-      "margin": 2.6567
+      "miaHome": 0.5771,
+      "margin": 2.5818
     },
     {
       "start": 2003,
       "label": "2003 → current",
-      "games": 6118,
+      "games": 6147,
       "backtest": null,
-      "miaHome": 0.5629,
-      "margin": 2.1042
+      "miaHome": 0.5608,
+      "margin": 2.0292
     },
     {
       "start": 2004,
       "label": "2004 → current",
-      "games": 5862,
+      "games": 5891,
       "backtest": null,
-      "miaHome": 0.5484,
-      "margin": 1.6157
+      "miaHome": 0.5462,
+      "margin": 1.54
     },
     {
       "start": 2005,
       "label": "2005 → current",
-      "games": 5606,
+      "games": 5635,
       "backtest": null,
-      "miaHome": 0.5493,
-      "margin": 1.6453
+      "miaHome": 0.547,
+      "margin": 1.5662
     },
     {
       "start": 2006,
       "label": "2006 → current",
-      "games": 5350,
+      "games": 5379,
       "backtest": null,
-      "miaHome": 0.5384,
-      "margin": 1.2808
+      "miaHome": 0.536,
+      "margin": 1.2002
     },
     {
       "start": 2007,
       "label": "2007 → current",
-      "games": 5094,
+      "games": 5123,
       "backtest": null,
-      "miaHome": 0.5327,
-      "margin": 1.0887
+      "miaHome": 0.5302,
+      "margin": 1.0053
     },
     {
       "start": 2008,
       "label": "2008 → current",
-      "games": 4838,
+      "games": 4867,
       "backtest": null,
-      "miaHome": 0.5368,
-      "margin": 1.2281
+      "miaHome": 0.5342,
+      "margin": 1.1395
     },
     {
       "start": 2009,
       "label": "2009 → current",
-      "games": 4582,
+      "games": 4611,
       "backtest": null,
-      "miaHome": 0.5064,
-      "margin": 0.2126
+      "miaHome": 0.5038,
+      "margin": 0.1262
     },
     {
       "start": 2010,
       "label": "2010 → current",
-      "games": 4326,
+      "games": 4355,
       "backtest": null,
-      "miaHome": 0.4811,
-      "margin": -0.6291
+      "miaHome": 0.4785,
+      "margin": -0.7145
     },
     {
       "start": 2011,
       "label": "2011 → current",
-      "games": 4070,
+      "games": 4099,
       "backtest": null,
-      "miaHome": 0.4826,
-      "margin": -0.5809
+      "miaHome": 0.4798,
+      "margin": -0.6718
     },
     {
       "start": 2012,
       "label": "2012 → current",
-      "games": 3814,
+      "games": 3843,
       "backtest": null,
-      "miaHome": 0.4836,
-      "margin": -0.5452
+      "miaHome": 0.4807,
+      "margin": -0.6425
     },
     {
       "start": 2013,
       "label": "2013 → current",
-      "games": 3558,
+      "games": 3587,
       "backtest": null,
-      "miaHome": 0.4727,
-      "margin": -0.9103
+      "miaHome": 0.4696,
+      "margin": -1.011
     },
     {
       "start": 2014,
       "label": "2014 → current",
-      "games": 3302,
+      "games": 3331,
       "backtest": null,
-      "miaHome": 0.4688,
-      "margin": -1.0413
+      "miaHome": 0.4655,
+      "margin": -1.1482
     },
     {
       "start": 2015,
       "label": "2015 → current",
-      "games": 3046,
+      "games": 3075,
       "backtest": null,
-      "miaHome": 0.4638,
-      "margin": -1.2078
+      "miaHome": 0.4603,
+      "margin": -1.3216
     },
     {
       "start": 2016,
       "label": "2016 → current",
-      "games": 2790,
+      "games": 2819,
       "backtest": null,
-      "miaHome": 0.4626,
-      "margin": -1.2478
+      "miaHome": 0.4589,
+      "margin": -1.3709
     },
     {
       "start": 2017,
       "label": "2017 → current",
-      "games": 2534,
+      "games": 2563,
       "backtest": null,
-      "miaHome": 0.4524,
-      "margin": -1.5897
+      "miaHome": 0.4484,
+      "margin": -1.7203
     },
     {
       "start": 2018,
       "label": "2018 → current",
-      "games": 2278,
+      "games": 2307,
       "backtest": null,
-      "miaHome": 0.4683,
-      "margin": -1.0562
+      "miaHome": 0.4638,
+      "margin": -1.2074
     },
     {
       "start": 2019,
       "label": "2019 → current",
-      "games": 2022,
+      "games": 2051,
       "backtest": null,
-      "miaHome": 0.4739,
-      "margin": -0.8686
+      "miaHome": 0.4688,
+      "margin": -1.0404
     },
     {
       "start": 2020,
       "label": "2020 → current",
-      "games": 1766,
+      "games": 1795,
       "backtest": null,
-      "miaHome": 0.4983,
-      "margin": -0.0554
+      "miaHome": 0.4921,
+      "margin": -0.2627
     },
     {
       "start": 2021,
       "label": "2021 → current",
-      "games": 1510,
+      "games": 1539,
       "backtest": null,
-      "miaHome": 0.4374,
-      "margin": -2.0926
+      "miaHome": 0.4314,
+      "margin": -2.2921
     },
     {
       "start": 2022,
       "label": "2022 → current",
-      "games": 1238,
+      "games": 1267,
       "backtest": null,
-      "miaHome": 0.3775,
-      "margin": -4.1458
+      "miaHome": 0.372,
+      "margin": -4.336
     },
     {
       "start": 2023,
       "label": "2023 → current",
-      "games": 967,
+      "games": 996,
       "backtest": null,
-      "miaHome": 0.3459,
-      "margin": -5.2689
+      "miaHome": 0.3402,
+      "margin": -5.4716
     },
     {
       "start": 2024,
       "label": "2024 → current",
-      "games": 695,
+      "games": 724,
       "backtest": {
-        "games": 150,
-        "modelBrier": 0.2325,
-        "modelLogLoss": 0.6589,
-        "marketBrier": 0.211,
-        "marketLogLoss": 0.6122
+        "games": 179,
+        "modelBrier": 0.2338,
+        "modelLogLoss": 0.6609,
+        "marketBrier": 0.2108,
+        "marketLogLoss": 0.6101
       },
-      "miaHome": 0.2558,
-      "margin": -8.7356
+      "miaHome": 0.2524,
+      "margin": -8.8672
     },
     {
       "start": 2025,
       "label": "2025 → current",
-      "games": 423,
+      "games": 452,
       "backtest": {
-        "games": 150,
-        "modelBrier": 0.2253,
-        "modelLogLoss": 0.6402,
-        "marketBrier": 0.211,
-        "marketLogLoss": 0.6122
+        "games": 179,
+        "modelBrier": 0.2242,
+        "modelLogLoss": 0.637,
+        "marketBrier": 0.2108,
+        "marketLogLoss": 0.6101
       },
-      "miaHome": 0.2991,
-      "margin": -7.0073
+      "miaHome": 0.2919,
+      "margin": -7.2785
     },
     {
       "start": 2026,
       "label": "Current season only",
-      "games": 151,
+      "games": 180,
       "backtest": {
-        "games": 150,
-        "modelBrier": 0.2328,
-        "modelLogLoss": 0.6574,
-        "marketBrier": 0.211,
-        "marketLogLoss": 0.6122
+        "games": 179,
+        "modelBrier": 0.2286,
+        "modelLogLoss": 0.6484,
+        "marketBrier": 0.2108,
+        "marketLogLoss": 0.6101
       },
-      "miaHome": 0.2675,
-      "margin": -8.2531
+      "miaHome": 0.2634,
+      "margin": -8.4143
     }
   ],
   "mlb": [
@@ -551,79 +551,79 @@
     {
       "start": 2017,
       "label": "2017 → current",
-      "games": 10977,
+      "games": 11062,
       "backtest": null
     },
     {
       "start": 2018,
       "label": "2018 → current",
-      "games": 9748,
+      "games": 9833,
       "backtest": null
     },
     {
       "start": 2019,
       "label": "2019 → current",
-      "games": 8518,
+      "games": 8603,
       "backtest": null
     },
     {
       "start": 2020,
       "label": "2020 → current",
-      "games": 7459,
+      "games": 7544,
       "backtest": null
     },
     {
       "start": 2021,
       "label": "2021 → current",
-      "games": 6379,
+      "games": 6464,
       "backtest": null
     },
     {
       "start": 2022,
       "label": "2022 → current",
-      "games": 5149,
+      "games": 5234,
       "backtest": null
     },
     {
       "start": 2023,
       "label": "2023 → current",
-      "games": 3919,
+      "games": 4004,
       "backtest": null
     },
     {
       "start": 2024,
       "label": "2024 → current",
-      "games": 2688,
+      "games": 2773,
       "backtest": {
-        "games": 226,
-        "modelBrier": 0.2275,
-        "modelLogLoss": 0.6459,
-        "marketBrier": 0.1926,
-        "marketLogLoss": 0.5664
+        "games": 311,
+        "modelBrier": 0.24,
+        "modelLogLoss": 0.6747,
+        "marketBrier": 0.2044,
+        "marketLogLoss": 0.5928
       }
     },
     {
       "start": 2025,
       "label": "2025 → current",
-      "games": 1457,
+      "games": 1542,
       "backtest": {
-        "games": 226,
-        "modelBrier": 0.2212,
-        "modelLogLoss": 0.6291,
-        "marketBrier": 0.1926,
-        "marketLogLoss": 0.5664
+        "games": 311,
+        "modelBrier": 0.2334,
+        "modelLogLoss": 0.6583,
+        "marketBrier": 0.2044,
+        "marketLogLoss": 0.5928
       }
     },
     {
       "start": 2026,
       "label": "Current season only",
-      "games": 226,
+      "games": 311,
       "backtest": {
-        "games": 210,
-        "modelBrier": 0.2405,
-        "modelLogLoss": 0.6746,
-        "marketBrier": 0.1928,
-        "marketLogLoss": 0.5665
+        "games": 295,
+        "modelBrier": 0.2403,
+        "modelLogLoss": 0.6744,
+        "marketBrier": 0.2052,
+        "marketLogLoss": 0.5944
       }
     }
   ]

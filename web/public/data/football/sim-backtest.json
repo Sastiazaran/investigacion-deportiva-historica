@@ -2,25 +2,25 @@
   "schemaVersion": 1,
   "sport": "football",
   "model": "Dixon-Coles",
-  "generatedAt": "2026-11-20T15:24:38.738Z",
+  "generatedAt": "2026-12-04T14:46:11.440Z",
   "beatsMarket": false,
-  "statement": "Does not beat the closing line on every scored market. football result trails the closing line. Brier 0.5951 versus 0.5778. Log loss 0.9965 versus 0.9709. The 5% rule returned -7.3% on 56859 bets across 62,820 games.",
+  "statement": "Does not beat the closing line on every scored market. football result trails the closing line. Brier 0.5952 versus 0.5779. Log loss 0.9966 versus 0.9710. The 5% rule returned -7.3% on 57015 bets across 62,974 games.",
   "markets": {
     "result": {
-      "games": 62820,
+      "games": 62974,
       "model": {
-        "brier": 0.5951,
-        "logLoss": 0.9965
+        "brier": 0.5952,
+        "logLoss": 0.9966
       },
       "market": {
-        "brier": 0.5778,
-        "logLoss": 0.9709
+        "brier": 0.5779,
+        "logLoss": 0.971
       },
       "roiEdge5": {
-        "bets": 56859,
-        "wins": 14500,
-        "staked": 56859,
-        "profit": -4134.57,
+        "bets": 57015,
+        "wins": 14533,
+        "staked": 57015,
+        "profit": -4142.28,
         "roi": -0.0727
       },
       "beatsMarket": false
