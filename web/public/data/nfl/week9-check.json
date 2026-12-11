@@ -14,9 +14,9 @@
       "away": "JAX",
       "home": "BAL",
       "spread": -8.5,
-      "modelHome": 0.299,
+      "modelHome": 0.3215,
       "marketHome": 0.2133,
-      "gap": 0.0857,
+      "gap": 0.1083,
       "flagged": false
     },
     {
@@ -24,9 +24,9 @@
       "away": "CIN",
       "home": "ATL",
       "spread": -3,
-      "modelHome": 0.431,
+      "modelHome": 0.446,
       "marketHome": 0.3836,
-      "gap": 0.0475,
+      "gap": 0.0624,
       "flagged": false
     },
     {
@@ -34,9 +34,9 @@
       "away": "DEN",
       "home": "CAR",
       "spread": -3,
-      "modelHome": 0.4098,
+      "modelHome": 0.3833,
       "marketHome": 0.417,
-      "gap": 0.0073,
+      "gap": 0.0337,
       "flagged": false
     },
     {
@@ -44,9 +44,9 @@
       "away": "DAL",
       "home": "IND",
       "spread": -4.5,
-      "modelHome": 0.5263,
+      "modelHome": 0.5512,
       "marketHome": 0.3425,
-      "gap": 0.1838,
+      "gap": 0.2087,
       "flagged": true
     },
     {
@@ -54,9 +54,9 @@
       "away": "NYJ",
       "home": "KC",
       "spread": 9.5,
-      "modelHome": 0.8181,
+      "modelHome": 0.8212,
       "marketHome": 0.8043,
-      "gap": 0.0138,
+      "gap": 0.017,
       "flagged": false
     },
     {
@@ -64,9 +64,9 @@
       "away": "DET",
       "home": "MIA",
       "spread": -6.5,
-      "modelHome": 0.2919,
+      "modelHome": 0.2751,
       "marketHome": 0.2779,
-      "gap": 0.014,
+      "gap": 0.0028,
       "flagged": false
     },
     {
@@ -74,9 +74,9 @@
       "away": "CLE",
       "home": "NO",
       "spread": 4.5,
-      "modelHome": 0.5475,
+      "modelHome": 0.5278,
       "marketHome": 0.6636,
-      "gap": 0.1162,
+      "gap": 0.1358,
       "flagged": false
     },
     {
@@ -84,9 +84,9 @@
       "away": "NYG",
       "home": "PHI",
       "spread": -3,
-      "modelHome": 0.5648,
+      "modelHome": 0.5761,
       "marketHome": 0.4066,
-      "gap": 0.1582,
+      "gap": 0.1695,
       "flagged": true
     },
     {
@@ -94,9 +94,9 @@
       "away": "LA",
       "home": "WAS",
       "spread": -4.5,
-      "modelHome": 0.2711,
+      "modelHome": 0.2724,
       "marketHome": 0.3364,
-      "gap": 0.0652,
+      "gap": 0.0639,
       "flagged": false
     },
     {
@@ -104,9 +104,9 @@
       "away": "HOU",
       "home": "LAC",
       "spread": -5.5,
-      "modelHome": 0.3432,
+      "modelHome": 0.3489,
       "marketHome": 0.331,
-      "gap": 0.0122,
+      "gap": 0.0179,
       "flagged": false
     },
     {
@@ -114,9 +114,9 @@
       "away": "GB",
       "home": "NE",
       "spread": 3,
-      "modelHome": 0.6637,
+      "modelHome": 0.6525,
       "marketHome": 0.6225,
-      "gap": 0.0412,
+      "gap": 0.0301,
       "flagged": false
     },
     {
@@ -124,9 +124,9 @@
       "away": "ARI",
       "home": "SEA",
       "spread": 8.5,
-      "modelHome": 0.8759,
+      "modelHome": 0.8829,
       "marketHome": 0.7867,
-      "gap": 0.0892,
+      "gap": 0.0961,
       "flagged": false
     },
     {
@@ -134,9 +134,9 @@
       "away": "LV",
       "home": "SF",
       "spread": 8.5,
-      "modelHome": 0.8331,
+      "modelHome": 0.8386,
       "marketHome": 0.7715,
-      "gap": 0.0616,
+      "gap": 0.0671,
       "flagged": false
     },
     {
@@ -144,9 +144,9 @@
       "away": "TB",
       "home": "CHI",
       "spread": 6.5,
-      "modelHome": 0.6475,
+      "modelHome": 0.6567,
       "marketHome": 0.7136,
-      "gap": 0.066,
+      "gap": 0.0568,
       "flagged": false
     },
     {
@@ -154,9 +154,9 @@
       "away": "BUF",
       "home": "MIN",
       "spread": -3,
-      "modelHome": 0.3984,
+      "modelHome": 0.4182,
       "marketHome": 0.3775,
-      "gap": 0.0209,
+      "gap": 0.0407,
       "flagged": false
     }
   ],
@@ -164,7 +164,7 @@
     "miamiHome": {
       "home": "MIA",
       "away": "DET",
-      "modelHome": 0.2919
+      "modelHome": 0.2751
     }
   }
 }

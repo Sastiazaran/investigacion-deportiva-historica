@@ -2,52 +2,52 @@
   "schemaVersion": 1,
   "sport": "nfl",
   "model": "points",
-  "generatedAt": "2026-12-04T14:46:11.490Z",
+  "generatedAt": "2026-12-11T23:28:01.999Z",
   "beatsMarket": false,
-  "statement": "Does not beat the closing line on every scored market. nfl moneyline trails the closing line. Brier 0.2223 versus 0.2108. Log loss 0.6354 versus 0.6087. The 5% rule returned -4.5% on 3605 bets across 5,230 games. nfl spread trails the closing line. Brier 0.2622 versus 0.2501. Log loss 0.7199 versus 0.6933. The 5% rule returned -2.3% on 4899 bets across 6,912 games. nfl total trails the closing line. Brier 0.2645 versus 0.2501. Log loss 0.7252 versus 0.6934. The 5% rule returned -2.8% on 3874 bets across 5,172 games.",
+  "statement": "Does not beat the closing line on every scored market. nfl moneyline trails the closing line. Brier 0.2224 versus 0.2108. Log loss 0.6355 versus 0.6087. The 5% rule returned -4.5% on 3614 bets across 5,244 games. nfl spread trails the closing line. Brier 0.2622 versus 0.2501. Log loss 0.7200 versus 0.6933. The 5% rule returned -2.3% on 4908 bets across 6,926 games. nfl total trails the closing line. Brier 0.2646 versus 0.2501. Log loss 0.7252 versus 0.6934. The 5% rule returned -2.8% on 3886 bets across 5,186 games.",
   "markets": {
     "moneyline": {
-      "games": 5230,
+      "games": 5244,
       "model": {
-        "brier": 0.2223,
-        "logLoss": 0.6354
+        "brier": 0.2224,
+        "logLoss": 0.6355
       },
       "market": {
         "brier": 0.2108,
         "logLoss": 0.6087
       },
       "roiEdge5": {
-        "bets": 3605,
-        "wins": 1441,
-        "staked": 3605,
-        "profit": -162.946,
-        "roi": -0.0452
+        "bets": 3614,
+        "wins": 1443,
+        "staked": 3614,
+        "profit": -163.566,
+        "roi": -0.0453
       },
       "beatsMarket": false
     },
     "spread": {
-      "games": 6912,
+      "games": 6926,
       "model": {
         "brier": 0.2622,
-        "logLoss": 0.7199
+        "logLoss": 0.72
       },
       "market": {
         "brier": 0.2501,
         "logLoss": 0.6933
       },
       "roiEdge5": {
-        "bets": 4899,
-        "wins": 2458,
-        "staked": 4899,
-        "profit": -110.212,
-        "roi": -0.0225
+        "bets": 4908,
+        "wins": 2461,
+        "staked": 4908,
+        "profit": -113.524,
+        "roi": -0.0231
       },
       "beatsMarket": false
     },
     "total": {
-      "games": 5172,
+      "games": 5186,
       "model": {
-        "brier": 0.2645,
+        "brier": 0.2646,
         "logLoss": 0.7252
       },
       "market": {
@@ -55,11 +55,11 @@
         "logLoss": 0.6934
       },
       "roiEdge5": {
-        "bets": 3874,
-        "wins": 1936,
-        "staked": 3874,
-        "profit": -106.554,
-        "roi": -0.0275
+        "bets": 3886,
+        "wins": 1942,
+        "staked": 3886,
+        "profit": -107.068,
+        "roi": -0.0276
       },
       "beatsMarket": false
     }

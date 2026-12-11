@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:49:09.750Z",
+  "generatedAt": "2026-12-11T23:31:03.153Z",
   "sims": 40,
   "homeEfgBump": 0.0055,
   "note": "Bias is mean simulated total minus the comparison total. Positive means the simulator is high. The simulated total is the mean of the possession model for that matchup, including overtime.",
@@ -25,19 +25,19 @@
     {
       "season": 2026,
       "label": "2026-27",
-      "games": 325,
-      "meanSimulated": 228.95,
-      "meanSimHome": 115.32,
-      "meanSimAway": 113.63,
-      "meanActual": 225.36,
-      "meanActualHome": 113.32,
-      "meanActualAway": 112.04,
-      "bias": 3.59,
-      "mae": 14.86,
-      "closingGames": 325,
-      "meanClosing": 226.74,
-      "biasVsClose": 2.21,
-      "maeVsClose": 5.4
+      "games": 355,
+      "meanSimulated": 228.8,
+      "meanSimHome": 115.14,
+      "meanSimAway": 113.66,
+      "meanActual": 225.29,
+      "meanActualHome": 113.26,
+      "meanActualAway": 112.03,
+      "bias": 3.51,
+      "mae": 14.61,
+      "closingGames": 355,
+      "meanClosing": 226.42,
+      "biasVsClose": 2.38,
+      "maeVsClose": 5.66
     }
   ]
 }
